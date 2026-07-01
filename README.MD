@@ -84,7 +84,7 @@ The following preprocessing steps are performed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/house-price-predictor.git
+git clone https://github.com/aamjid/house-price-predictor.git
 ```
 
 ### 2. Move into the project folder
